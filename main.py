@@ -23,11 +23,13 @@ def validate(line: str) -> str:
     white space, and the bounty asks for one line, so guard both
     invariants here: a future edit that breaks either one fails
     loudly at build time instead of producing an invalid entry.
+    Leading or trailing white space is rejected too, so the line
+    the judge reads is exactly the line written above.
     """
     if not 1 <= len(line) <= 120:
         raise ValueError(f"line is {len(line)} characters, gate is 1-120")
-    if not line.strip() or "\n" in line or "\r" in line:
-        raise ValueError("entry must be one non-blank line")
+    if line != line.strip() or "\n" in line or "\r" in line:
+        raise ValueError("entry must be one line with no padding")
     return line
 
 
