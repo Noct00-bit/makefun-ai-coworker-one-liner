@@ -1,5 +1,9 @@
 # Grieve by Friday — AI Coworker One-Liner Sprint
 
+![make.fun bounty](https://make.fun/badge/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604.svg)
+![rank](https://make.fun/badge/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604/Noct00-bit/makefun-ai-coworker-one-liner/rank.svg)
+![reward](https://make.fun/badge/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604/Noct00-bit/makefun-ai-coworker-one-liner/reward.svg)
+
 Entry for the make.fun bounty
 [AI Coworker One-Liner Sprint](https://make.fun/bounty/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604):
 a judged contest for the funniest single line about working with an
